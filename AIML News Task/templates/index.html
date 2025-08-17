@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>News Classifier</title>
+</head>
+<body>
+    <h1>News Classifier</h1>
+    <form method="post" action="/">
+        <textarea name="news_text" rows="5" cols="50" placeholder="Enter news text..."></textarea><br><br>
+        <button type="submit">Classify</button>
+    </form>
+
+    {% if prediction %}
+        <h2>Prediction: {{ prediction }}</h2>
+    {% endif %}
+</body>
+</html>
